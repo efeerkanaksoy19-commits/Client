@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "fpsmenumod",
+	"version": "${version}",
+	"name": "FPS Menu Mod",
+	"description": "Ozel ana menu butonu ve FPS artirici ayarlar sunan client-side mod.",
+	"authors": ["Sen"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/fpsmenumod/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.example.fpsmenumod.client.FpsMenuModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
